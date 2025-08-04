@@ -1,0 +1,14 @@
+
+
+NAME : arulkumar
+AGE : 17
+FATHER NAME : rajakumar
+MOTHER NAME : anitha
+PHONE NUMBER : 8754673993
+EMAIL : arulkumar82@
+ADDRESS : akkur mukkuttu 2/627 tamil nagar
+COURSE 1: 0
+COURSE 2: 0
+GENDER : 0
+GENDER :0
+country :.!frame.!frame.!combobox
